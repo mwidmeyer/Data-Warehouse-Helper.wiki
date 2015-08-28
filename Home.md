@@ -6,7 +6,7 @@ Welcome to the Data-Warehouse-Helper wiki!
 
 Scans schema of source database and captures structure/metadata.
 
-## Staging Table Shredder
+## [Staging Table Shredder](Staging-Table-Shredder)
 
 ## Historical Schema Generator
 
